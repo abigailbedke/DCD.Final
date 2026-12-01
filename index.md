@@ -14,7 +14,7 @@ I really enjoyed this project. I still had trouble at the end exporting the file
 ## Electronic Circuitry and Physical Computing
 
 ## Machine Embroidery
-![Screenshot of a simple monkey image made on ink scape.](inkscapepractice.png
+![Screenshot of a simple monkey image made on ink scape.](inkscapepractice.png)
 Both fabric work and digital design use patterns, shapes, and careful placement to create an image. I noticed that digital designs are similar to embroidery because they are both built from smaller details that come together to create a final picture. This connects to Monteiro's idea that digital images are similar to woven fabric. Monteiro explains that digital images and fabric have similar structures because they are both created through smaller elements arranged in patterns. I thought this was interesting because my design starts as a digital image but can be transformed into embroidery using individual stitches, showing how two different materials can be used to create the same image. 
 
 During the design process I had many elaborate ideas that I had to tone down/ alter for the assignment.  I had to change my thinking process from traditional 2d mediums where you can layer and think more of the final product. This forced me to slow down while I was designing and think of the final embroidered design rather than the image that was on the screen. Similarly,  Designing with only circles and squares while still making the monkey recognisable was an interesting challenge that forced me to think more than create. 
