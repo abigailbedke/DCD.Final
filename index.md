@@ -11,5 +11,11 @@ This unit was a very big learning curve for me. I enjoyed the process of recordi
 ## Video Narrative
 
 I really enjoyed this project. I still had trouble at the end exporting the files, but I was able to successfully upload all of my clips! This assignment taught me how to use premier, utilize different shot types, and how to appropriately space/time a short story. Editing a digital video works by taking a larger clip and cutting it to connect with other clips. I think non-linear editing means working out of order. I did this for most of my project because I had a solid idea for how I wanted my video to end, but I had to keep reworking the start. If I had done this project again I would like to experiment with sound more. Maybe add background music or feature sounds from the recorder. 
+## Electronic Circuitry and Physical Computing
 
-![Screenshot of a simple monkey image made on ink scape.](inkscapepractice.png)
+## Machine Embroidery
+![Screenshot of a simple monkey image made on ink scape.](inkscapepractice.png
+Both fabric work and digital design use patterns, shapes, and careful placement to create an image. I noticed that digital designs are similar to embroidery because they are both built from smaller details that come together to create a final picture. This connects to Monteiro's idea that digital images are similar to woven fabric. Monteiro explains that digital images and fabric have similar structures because they are both created through smaller elements arranged in patterns. I thought this was interesting because my design starts as a digital image but can be transformed into embroidery using individual stitches, showing how two different materials can be used to create the same image. 
+
+During the design process I had many elaborate ideas that I had to tone down/ alter for the assignment.  I had to change my thinking process from traditional 2d mediums where you can layer and think more of the final product. This forced me to slow down while I was designing and think of the final embroidered design rather than the image that was on the screen. Similarly,  Designing with only circles and squares while still making the monkey recognisable was an interesting challenge that forced me to think more than create. 
+
