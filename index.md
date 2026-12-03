@@ -1,5 +1,8 @@
 # Final Portfolio DCD 100
-This is a collection of everything I have learned/created while taking DCD 100. Each Unit 
+Throughout this semester, I explored different ways technology can be used as a creative tool. DCD 200 introduced me to the relationship between digital media, art, and everyday life. Through a variety of projects, I learned how to work with different forms of digital design, including Markdown, sound recording and editing, video production, electronic circuits, and machine embroidery.
+Each assignment introduced new software, tools, and techniques that challenged me to think differently about the creative process. I learned to use programs such as Inkscape, Adobe Audition, and Premiere Pro, while also exploring how digital designs can be translated into physical forms. Our readings and class discussions helped me better understand how technology influences the way we create, communicate, and experience the world around us.
+This portfolio brings together the work completed throughout the semester, highlighting the skills I developed, the challenges I encountered, and how my understanding of digital culture and design has grown.
+
 ## Digital Humanities and Markdown
 [Markdown Practice and reflection](https://abigailbedke.github.io/Mark-down-practice/)
 
@@ -21,7 +24,7 @@ I really enjoyed this project. I still had trouble at the end exporting the file
 For this project, I used a Circuit Playground Express and Microsoft MakeCode to create and modify an electronic circuit project. Starting with an existing example, the assignment involved building a working project, making at least three substantial changes to the original code. We read Jennifer Gabrys’s [How to Do Things with Sensors](https://manifold.umn.edu/read/untitled-edba05d8-fc2e-4be6-a906-2b799ad88247/section/43f73cc0-1694-4fda-ba05-b425579f01fd), which explored how sensors and electronic tool kits work and how building with technology can help us better understand the devices around us. The reading connected to the hands-on assignment by showing how experimenting with circuits and code can reveal the technology behind everyday devices.
 ![screenshot of swoard code](Untitled2.png). 
 
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](2.png)
+![screenshot of coding on make code.](Untitled 3.png)
 
  For this project, I started with a flame animation. I wanted to take the original project and make it my own by changing how it responded to different movements. I changed the flame colors to blue and cyan, added a green light effect when the Circuit Playground was tilted, and replaced the original shake effect with a sequence of musical notes.
  One of the biggest things I learned was how much programming goes into even simple electronic devices. The Circuit Playground uses sensors to recognize movements like shaking and tilting, and the code tells it how to respond. This made me think about how similar technology is used in everyday devices, such as phones that recognize when they are turned or motion-activated lights. My biggest challenge was understanding what all the original code meant and what each section actually did. Before I could make changes, I had to understand how the original flame animation worked. I used research and experimentation to figure out what different coding blocks did. Adding the musical notes was also challenging because I don't have much knowledge of music, so I had to experiment with different notes to create a sound I liked.
