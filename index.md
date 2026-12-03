@@ -19,7 +19,14 @@ I really enjoyed this project. I still had trouble at the end exporting the file
 ## Electronic Circuitry and Physical Computing
 
 For this project, I used a Circuit Playground Express and Microsoft MakeCode to create and modify an electronic circuit project. Starting with an existing example, the assignment involved building a working project, making at least three substantial changes to the original code. We read Jennifer Gabrys’s [How to Do Things with Sensors](https://manifold.umn.edu/read/untitled-edba05d8-fc2e-4be6-a906-2b799ad88247/section/43f73cc0-1694-4fda-ba05-b425579f01fd), which explored how sensors and electronic tool kits work and how building with technology can help us better understand the devices around us. The reading connected to the hands-on assignment by showing how experimenting with circuits and code can reveal the technology behind everyday devices.
-![swoard code](Untitled2.png)
+![screenshot of swoard code](Untitled2.png). 
+
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](2.png)
+
+ For this project, I started with a flame animation. I wanted to take the original project and make it my own by changing how it responded to different movements. I changed the flame colors to blue and cyan, added a green light effect when the Circuit Playground was tilted, and replaced the original shake effect with a sequence of musical notes.
+ One of the biggest things I learned was how much programming goes into even simple electronic devices. The Circuit Playground uses sensors to recognize movements like shaking and tilting, and the code tells it how to respond. This made me think about how similar technology is used in everyday devices, such as phones that recognize when they are turned or motion-activated lights. My biggest challenge was understanding what all the original code meant and what each section actually did. Before I could make changes, I had to understand how the original flame animation worked. I used research and experimentation to figure out what different coding blocks did. Adding the musical notes was also challenging because I don't have much knowledge of music, so I had to experiment with different notes to create a sound I liked.
+ This project taught me that learning something technical takes patience and a willingness to experiment. It also showed me how collaboration can help people learn from each other's ideas and approaches to solving problems. In the future, I would like to expand this project by adding more movement sensors and different light and sound effects. I think it would be interesting to use a circuit board to create an interactive art piece that responds to people as they move around it.
+
 
 ## Machine Embroidery
 
