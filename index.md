@@ -3,6 +3,8 @@ This is a collection of everything I have learned/created while taking DCD 100. 
 ## Markdown
 [Markdown Practice and reflection](https://abigailbedke.github.io/Mark-down-practice/)
 
+This project involved learning and using Markdown, a lightweight markup language used to format digital writing. After reading [Markdown: A Lightweight Markup Language](https://wg.criticalcodestudies.com/index.php?p=%2Fdiscussion%2F226%2Fmarkdown-a-lightweight-markup-language-2004) (2004), I responded to the discussion questions by exploring Markdown's purpose, capabilities, limitations, and how it has changed over time. I used headings, lists, links, and bold and italic formatting to organize my reflection. The final project was published as a webpage using GitHub Pages.
+
 ## Soundscapes
 [Pickleball Soundscape](https://on.soundcloud.com/UEzSLCMmks41MS89xK) on Soundcloud
 
