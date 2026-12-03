@@ -1,4 +1,4 @@
-# Final Portfolio DCD 100
+# <div align="center">Final Portfolio DCD 100
 Throughout this semester, I explored different ways technology can be used as a creative tool. DCD 200 introduced me to the relationship between digital media, art, and everyday life. Through a variety of projects, I learned how to work with different forms of digital design, including Markdown, sound recording and editing, video production, electronic circuits, and machine embroidery.
 Each assignment introduced new software, tools, and techniques that challenged me to think differently about the creative process. I learned to use programs such as Inkscape, Adobe Audition, and Premiere Pro, while also exploring how digital designs can be translated into physical forms. Our readings and class discussions helped me better understand how technology influences the way we create, communicate, and experience the world around us.
 This portfolio brings together the work completed throughout the semester, highlighting the skills I developed, the challenges I encountered, and how my understanding of digital culture and design has grown.
