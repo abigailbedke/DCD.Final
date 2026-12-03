@@ -1,11 +1,13 @@
 # Final Portfolio DCD 100
 This is a collection of everything I have learned/created while taking DCD 100. Each Unit 
-## Markdown
+## Digital Humanities and Markdown
 [Markdown Practice and reflection](https://abigailbedke.github.io/Mark-down-practice/)
 
 This project involved learning and using Markdown, a lightweight markup language used to format digital writing. After reading [Markdown: A Lightweight Markup Language](https://wg.criticalcodestudies.com/index.php?p=%2Fdiscussion%2F226%2Fmarkdown-a-lightweight-markup-language-2004) (2004), I responded to the discussion questions by exploring Markdown's purpose, capabilities, limitations, and how it has changed over time. I used headings, lists, links, and bold and italic formatting to organize my reflection. The final project was published as a webpage using GitHub Pages.
 
 ## Soundscapes
+
+
 [Pickleball Soundscape](https://on.soundcloud.com/UEzSLCMmks41MS89xK) on Soundcloud
 
 This unit was a very big learning curve for me. I enjoyed the process of recording and mixing but the transition stages were what killed me. I had a very difficult time navigating how to get my files into Audition. It seemed everything I tried led to a new problem. However, it was very interesting to see how mixing a couple different sounds next to each other led to a whole landscape in my mind.
