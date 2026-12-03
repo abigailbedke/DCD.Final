@@ -22,7 +22,7 @@ I really enjoyed this project. I still had trouble at the end exporting the file
 ## Electronic Circuitry and Physical Computing
 
 For this project, I used a Circuit Playground Express and Microsoft MakeCode to create and modify an electronic circuit project. Starting with an existing example, the assignment involved building a working project, making at least three substantial changes to the original code. We read Jennifer Gabrys’s [How to Do Things with Sensors](https://manifold.umn.edu/read/untitled-edba05d8-fc2e-4be6-a906-2b799ad88247/section/43f73cc0-1694-4fda-ba05-b425579f01fd), which explored how sensors and electronic tool kits work and how building with technology can help us better understand the devices around us. The reading connected to the hands-on assignment by showing how experimenting with circuits and code can reveal the technology behind everyday devices.
-![screenshot of swoard code](Untitled2.png). 
+![screenshot of swoard code](pickleballicon.png). 
 
 ![screenshot of coding on make code.](Untitled 3.png)
 
