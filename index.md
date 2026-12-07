@@ -26,7 +26,7 @@ The theme of this assignmnet was change. After developing two different ideas, a
 ## Electronic Circuitry and Physical Computing
 
 For this project, I used a Circuit Playground Express and Microsoft MakeCode to create and modify an electronic circuit project. Starting with an existing example, the assignment involved building a working project, making at least three substantial changes to the original code. We read Jennifer Gabrys’s [How to Do Things with Sensors](https://manifold.umn.edu/read/untitled-edba05d8-fc2e-4be6-a906-2b799ad88247/section/43f73cc0-1694-4fda-ba05-b425579f01fd), which explored how sensors and electronic tool kits work and how building with technology can help us better understand the devices around us. The reading connected to the hands-on assignment by showing how experimenting with circuits and code can reveal the technology behind everyday devices.
-![screenshot of swoard code](swoardcode.png). 
+![screenshot of swoard code](swoardcode.png). ![final cardboard swoard](circutswoard.HEIC). 
 
 
 **Reflection:**  For this project, I started with a flame animation. I wanted to take the original project and make it my own by changing how it responded to different movements. I changed the flame colors to blue and cyan, added a green light effect when the Circuit Playground was tilted, and replaced the original shake effect with a sequence of musical notes.
