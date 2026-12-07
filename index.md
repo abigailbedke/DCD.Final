@@ -3,24 +3,24 @@ Throughout this semester, I explored different ways technology can be used as a 
 Each assignment introduced new software, tools, and techniques that challenged me to think differently about the creative process. I learned to use programs such as Inkscape, Adobe Audition, and Premiere Pro, while also exploring how digital designs can be translated into physical forms. Our readings and class discussions helped me better understand how technology influences the way we create, communicate, and experience the world around us.
 This portfolio brings together the work completed throughout the semester, highlighting the skills I developed, the challenges I encountered, and how my understanding of digital culture and design has grown.
 
-## Digital Humanities and Markdown
+## Markdown Practice and Exploration
 [Markdown Practice and reflection](https://abigailbedke.github.io/Mark-down-practice/)
 
 This project involved learning and using Markdown, a lightweight markup language used to format digital writing. After reading [Markdown: A Lightweight Markup Language](https://wg.criticalcodestudies.com/index.php?p=%2Fdiscussion%2F226%2Fmarkdown-a-lightweight-markup-language-2004) (2004), I responded to the discussion questions by exploring Markdown's purpose, capabilities, limitations, and how it has changed over time. I used headings, lists, links, and bold and italic formatting to organize my reflection. The final project was published as a webpage using GitHub Pages.
 
-## Soundscapes  
+## Pickleball Soundscapes  
  <img src=pickleballicon.png align="left" width="200" style="margin-right: 15px;">.For this project, I recorded ambient and feature sounds using a TASCAM recorder to create a short soundscape that represented a pickleball court. I collected my own recordings during multiple sessions and used Adobe Audition to edit, layer, and blend the sounds together. The goal was to create a cohesive audio narrative that allowed listeners to imagine and experience the atmosphere of the location without actually being there.. Before starting the project, we listened to and discussed several similar projects. These included Episode Five of [Ways of Hearing](https://www.radiotopia.fm/showcase/ways-of-hearing) ,and [The Roaring 20's](https://roaringtwenties.princeton.edu), an interactive soundscape.
 
 [Pickleball Soundscape](https://on.soundcloud.com/UEzSLCMmks41MS89xK) on Soundcloud
 
 **Reflection:** This unit was a very big learning curve for me. I enjoyed the process of recording and mixing but the transition stages were what killed me. I had a very difficult time navigating how to get my files into Audition. It seemed everything I tried led to a new problem. However, it was very interesting to see how mixing a couple different sounds next to each other led to a whole landscape in my mind.
 
-## Video Narrative
+## Video Narrative "Problem Solving"
 The theme of this assignmnet was change. After developing two different ideas, a final concept was selected and organized into a shot list before filming. The footage was then edited using Adobe Premiere Pro, with an emphasis on intentional framing, smooth transitions, and clear audio. The goal was to visually communicate a meaningful form of change through a series of short, carefully composed shots.
 
 **Reflection:** I really enjoyed this project. I still had trouble at the end exporting the files, but I was able to successfully upload all of my clips! This assignment taught me how to use premier, utilize different shot types, and how to appropriately space/time a short story. Editing a digital video works by taking a larger clip and cutting it to connect with other clips. I think non-linear editing means working out of order. I did this for most of my project because I had a solid idea for how I wanted my video to end, but I had to keep reworking the start. If I had done this project again I would like to experiment with sound more. Maybe add background music or feature sounds from the recorder. 
 
-[Video Narrative "Problem Solving"](https://youtu.be/VTqMjecKioM)
+[Video Narrative "Problem Solving"](https://youtu.be/VTqMjecKioM) Link to Youtube
 ## Electronic Circuitry and Physical Computing
 
 For this project, I used a Circuit Playground Express and Microsoft MakeCode to create and modify an electronic circuit project. Starting with an existing example, the assignment involved building a working project, making at least three substantial changes to the original code. We read Jennifer Gabrys’s [How to Do Things with Sensors](https://manifold.umn.edu/read/untitled-edba05d8-fc2e-4be6-a906-2b799ad88247/section/43f73cc0-1694-4fda-ba05-b425579f01fd), which explored how sensors and electronic tool kits work and how building with technology can help us better understand the devices around us. The reading connected to the hands-on assignment by showing how experimenting with circuits and code can reveal the technology behind everyday devices.
