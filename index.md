@@ -40,7 +40,7 @@ This assignment focused on designing a unique 2-D companion character using vect
 [Digital rendering of the Embroidery Design](https://youtu.be/9-yLCn-ijOs)
 
  
- ![simple monkey design](inkscapepractice.png)
+ ![simple monkey design](inkscapepractice.png)  ![monkey rendering on inkscape](monkeyrendering.png)
  
  **Reflection:** Both fabric work and digital design use patterns, shapes, and careful placement to create an image. I noticed that digital designs are similar to embroidery because they are both built from smaller details that come together to create a final picture. This connects to Monteiro's idea that digital images are similar to woven fabric. Monteiro explains that digital images and fabric have similar structures because they are both created through smaller elements arranged in patterns. I thought this was interesting because my design starts as a digital image but can be transformed into embroidery using individual stitches, showing how two different materials can be used to create the same image. 
 
