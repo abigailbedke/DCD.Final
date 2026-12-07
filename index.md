@@ -19,6 +19,7 @@ This project involved learning and using Markdown, a lightweight markup language
 The theme of this assignmnet was change. After developing two different ideas, a final concept was selected and organized into a shot list before filming. The footage was then edited using Adobe Premiere Pro, with an emphasis on intentional framing, smooth transitions, and clear audio. The goal was to visually communicate a meaningful form of change through a series of short, carefully composed shots.
 
 **Reflection:** I really enjoyed this project. I still had trouble at the end exporting the files, but I was able to successfully upload all of my clips! This assignment taught me how to use premier, utilize different shot types, and how to appropriately space/time a short story. Editing a digital video works by taking a larger clip and cutting it to connect with other clips. I think non-linear editing means working out of order. I did this for most of my project because I had a solid idea for how I wanted my video to end, but I had to keep reworking the start. If I had done this project again I would like to experiment with sound more. Maybe add background music or feature sounds from the recorder. 
+![thumbnailofvideo](videopic.png)
 
 [Video Narrative "Problem Solving"](https://youtu.be/VTqMjecKioM) Link to Youtube
 ## Electronic Circuitry and Physical Computing
